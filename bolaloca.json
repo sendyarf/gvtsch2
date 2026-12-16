@@ -1,18 +1,776 @@
 [
   {
-    "id": "DetroitRedWings-LosAngelesKings",
-    "league": "NHL",
+    "id": "SCVianense-Mafra",
+    "league": "Coupe Du Portugal",
     "team1": {
-      "name": "Detroit Red Wings",
+      "name": "SC Vianense",
       "logo": ""
     },
     "team2": {
-      "name": "Los Angeles Kings",
+      "name": "Mafra",
       "logo": ""
     },
     "kickoff_date": "2026-12-16",
-    "kickoff_time": "07:30",
+    "kickoff_time": "21:00",
     "match_date": "2026-12-16",
+    "match_time": "21:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=147",
+        "label": "CH-PT"
+      }
+    ]
+  },
+  {
+    "id": "AlFayha-AlNassr",
+    "league": "Saudi Pro League",
+    "team1": {
+      "name": "Al Fayha",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Al Nassr",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-16",
+    "kickoff_time": "23:00",
+    "match_date": "2026-12-16",
+    "match_time": "23:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=145",
+        "label": "CH-PT"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=155",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=70",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "Atromitos-AEKAthens",
+    "league": "Betfred Super League",
+    "team1": {
+      "name": "Atromitos",
+      "logo": ""
+    },
+    "team2": {
+      "name": "AEK Athens",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "00:00",
+    "match_date": "2026-12-17",
+    "match_time": "00:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=150",
+        "label": "CH-GR"
+      }
+    ]
+  },
+  {
+    "id": "Besiktas-OlimpiaMilano",
+    "league": "EuroLeague",
+    "team1": {
+      "name": "Besiktas",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Olimpia Milano",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "00:00",
+    "match_date": "2026-12-17",
+    "match_time": "00:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=65",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "GVVV-Feyenoord",
+    "league": "Knvb Beker",
+    "team1": {
+      "name": "GVVV",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Feyenoord",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "00:45",
+    "match_date": "2026-12-17",
+    "match_time": "00:45",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=142",
+        "label": "CH-NL"
+      }
+    ]
+  },
+  {
+    "id": "Maritimo-LusitaniaFC",
+    "league": "Coupe Du Portugal",
+    "team1": {
+      "name": "Maritimo",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Lusitania FC",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "01:00",
+    "match_date": "2026-12-17",
+    "match_time": "01:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=147",
+        "label": "CH-PT"
+      }
+    ]
+  },
+  {
+    "id": "Castellon-Albacete",
+    "league": "Coupe Du Roi",
+    "team1": {
+      "name": "Castellon",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Albacete",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "01:00",
+    "match_date": "2026-12-17",
+    "match_time": "01:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=161",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "Girona-Alaves",
+    "league": "Coupe Du Roi",
+    "team1": {
+      "name": "Girona",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Alaves",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "01:00",
+    "match_date": "2026-12-17",
+    "match_time": "01:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=162",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "ReusFCR-RealSociedad",
+    "league": "Coupe Du Roi",
+    "team1": {
+      "name": "Reus FCR",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Real Sociedad",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "01:00",
+    "match_date": "2026-12-17",
+    "match_time": "01:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=163",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "Hoek-AZAlkmaar",
+    "league": "Knvb Beker",
+    "team1": {
+      "name": "Hoek",
+      "logo": ""
+    },
+    "team2": {
+      "name": "AZ Alkmaar",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "02:00",
+    "match_date": "2026-12-17",
+    "match_time": "02:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=143",
+        "label": "CH-NL"
+      }
+    ]
+  },
+  {
+    "id": "Panathinaikos-CrvenaZvezdaMeridianbet",
+    "league": "EuroLeague",
+    "team1": {
+      "name": "Panathinaikos",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Crvena Zvezda Meridianbet",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "02:15",
+    "match_date": "2026-12-17",
+    "match_time": "02:15",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=64",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "CrystalPalace-Sunderland",
+    "league": "Efl Cup",
+    "team1": {
+      "name": "Crystal Palace",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Sunderland",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "02:30",
+    "match_date": "2026-12-17",
+    "match_time": "02:30",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=4",
+        "label": "CH-FR"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=91",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "Baskonia-Barcelona",
+    "league": "EuroLeague",
+    "team1": {
+      "name": "Baskonia",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Barcelona",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "02:30",
+    "match_date": "2026-12-17",
+    "match_time": "02:30",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=61",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "Napoli-Fiorentina",
+    "league": "Coppa Italia",
+    "team1": {
+      "name": "Napoli",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Fiorentina",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=140",
+        "label": "CH-IT"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=56",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=94",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "ArosaSC-AtlMadrid",
+    "league": "Coupe Du Roi",
+    "team1": {
+      "name": "Arosa SC",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Atl. Madrid",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=49",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=88",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "Mirandes-DepACoruna",
+    "league": "Coupe Du Roi",
+    "team1": {
+      "name": "Mirandes",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Dep. A Coruna",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=164",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "RayoMajadahonda-Osasuna",
+    "league": "Coupe Du Roi",
+    "team1": {
+      "name": "Rayo Majadahonda",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Osasuna",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=165",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "SantAndreu-Valencia",
+    "league": "Coupe Du Roi",
+    "team1": {
+      "name": "Sant Andreu",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Valencia",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=50",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "Liverpool-Bournemouth",
+    "league": "Efl Cup",
+    "team1": {
+      "name": "Liverpool",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Bournemouth",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=1",
+        "label": "CH-FR"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=127",
+        "label": "CH-GB"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=146",
+        "label": "CH-PT"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=87",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=98",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "PSV-Vitesse",
+    "league": "Knvb Beker",
+    "team1": {
+      "name": "PSV",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Vitesse",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=141",
+        "label": "CH-NL"
+      }
+    ]
+  },
+  {
+    "id": "ASRomaW-RealMadridW",
+    "league": "Ligue Des Champions Femmes",
+    "team1": {
+      "name": "AS Roma W",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Real Madrid W",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=90",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "BayernMunichW-BarcelonaW",
+    "league": "Ligue Des Champions Femmes",
+    "team1": {
+      "name": "Bayern Munich W",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Barcelona W",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=71",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "OLLyonnesW-HackenW",
+    "league": "Ligue Des Champions Femmes",
+    "team1": {
+      "name": "OL Lyonnes W",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Hacken W",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:00",
+    "match_date": "2026-12-17",
+    "match_time": "03:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=19",
+        "label": "CH-FR"
+      }
+    ]
+  },
+  {
+    "id": "SportingCP-AtleticoCP",
+    "league": "Coupe Du Portugal",
+    "team1": {
+      "name": "Sporting CP",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Atletico CP",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "03:45",
+    "match_date": "2026-12-17",
+    "match_time": "03:45",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=144",
+        "label": "CH-PT"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=69",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=78",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "BostonCeltics-WashingtonWizards",
+    "league": "NBA",
+    "team1": {
+      "name": "Boston Celtics",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Washington Wizards",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:00",
+    "match_date": "2026-12-17",
+    "match_time": "07:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=1",
+        "label": "CH-FR"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=170",
+        "label": "CH-US"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=63",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=88",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=97",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "CharlotteHornets-LosAngelesClippers",
+    "league": "NBA",
+    "team1": {
+      "name": "Charlotte Hornets",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Los Angeles Clippers",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:00",
+    "match_date": "2026-12-17",
+    "match_time": "07:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=171",
+        "label": "CH-US"
+      }
+    ]
+  },
+  {
+    "id": "DetroitPistons-PhoenixSuns",
+    "league": "NBA",
+    "team1": {
+      "name": "Detroit Pistons",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Phoenix Suns",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:00",
+    "match_date": "2026-12-17",
+    "match_time": "07:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=172",
+        "label": "CH-US"
+      }
+    ]
+  },
+  {
+    "id": "IndianaPacers-GoldenStateWarriors",
+    "league": "NBA",
+    "team1": {
+      "name": "Indiana Pacers",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Golden State Warriors",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:00",
+    "match_date": "2026-12-17",
+    "match_time": "07:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=173",
+        "label": "CH-US"
+      }
+    ]
+  },
+  {
+    "id": "OrlandoMagic-ClevelandCavaliers",
+    "league": "NBA",
+    "team1": {
+      "name": "Orlando Magic",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Cleveland Cavaliers",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:00",
+    "match_date": "2026-12-17",
+    "match_time": "07:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=174",
+        "label": "CH-US"
+      }
+    ]
+  },
+  {
+    "id": "Bucaramanga-SantaFe",
+    "league": "Liga Betplay Dimayor",
+    "team1": {
+      "name": "Bucaramanga",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Santa Fe",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:30",
+    "match_date": "2026-12-17",
+    "match_time": "07:30",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=70",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=81",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "BrooklynNets-DallasMavericks",
+    "league": "NBA",
+    "team1": {
+      "name": "Brooklyn Nets",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Dallas Mavericks",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:30",
+    "match_date": "2026-12-17",
     "match_time": "07:30",
     "duration": "3.5",
     "servers": [
@@ -23,55 +781,43 @@
     ]
   },
   {
-    "id": "ClevelandCavaliers-SanAntonioSpurs",
+    "id": "TorontoRaptors-SanAntonioSpurs",
     "league": "NBA",
     "team1": {
-      "name": "Cleveland Cavaliers",
+      "name": "Toronto Raptors",
       "logo": ""
     },
     "team2": {
       "name": "San Antonio Spurs",
       "logo": ""
     },
-    "kickoff_date": "2026-12-16",
-    "kickoff_time": "08:00",
-    "match_date": "2026-12-16",
-    "match_time": "08:00",
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:30",
+    "match_date": "2026-12-17",
+    "match_time": "07:30",
     "duration": "3.5",
     "servers": [
       {
-        "url": "https://multi.govoet.cc/?envivo=1",
-        "label": "CH-FR"
-      },
-      {
         "url": "https://multi.govoet.cc/?envivo=176",
         "label": "CH-US"
-      },
-      {
-        "url": "https://multi.govoet.cc/?envivo=63",
-        "label": "CH-ES"
-      },
-      {
-        "url": "https://multi.govoet.cc/?envivo=75",
-        "label": "CH-ES"
       }
     ]
   },
   {
-    "id": "MinnesotaWild-TorontoMapleLeafs",
+    "id": "PhiladelphiaFlyers-NewYorkRangers",
     "league": "NHL",
     "team1": {
-      "name": "Minnesota Wild",
+      "name": "Philadelphia Flyers",
       "logo": ""
     },
     "team2": {
-      "name": "Toronto Maple Leafs",
+      "name": "New York Rangers",
       "logo": ""
     },
-    "kickoff_date": "2026-12-16",
-    "kickoff_time": "08:00",
-    "match_date": "2026-12-16",
-    "match_time": "08:00",
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "07:30",
+    "match_date": "2026-12-17",
+    "match_time": "07:30",
     "duration": "3.5",
     "servers": [
       {
@@ -81,19 +827,19 @@
     ]
   },
   {
-    "id": "NashvillePredators-SeattleKraken",
-    "league": "NHL",
+    "id": "ChicagoBulls-UtahJazz",
+    "league": "NBA",
     "team1": {
-      "name": "Nashville Predators",
+      "name": "Chicago Bulls",
       "logo": ""
     },
     "team2": {
-      "name": "Seattle Kraken",
+      "name": "Utah Jazz",
       "logo": ""
     },
-    "kickoff_date": "2026-12-16",
+    "kickoff_date": "2026-12-17",
     "kickoff_time": "08:00",
-    "match_date": "2026-12-16",
+    "match_date": "2026-12-17",
     "match_time": "08:00",
     "duration": "3.5",
     "servers": [
@@ -104,19 +850,19 @@
     ]
   },
   {
-    "id": "StLouisBlues-WinnipegJets",
-    "league": "NHL",
+    "id": "MemphisGrizzlies-MiamiHeat",
+    "league": "NBA",
     "team1": {
-      "name": "St. Louis Blues",
+      "name": "Memphis Grizzlies",
       "logo": ""
     },
     "team2": {
-      "name": "Winnipeg Jets",
+      "name": "Miami Heat",
       "logo": ""
     },
-    "kickoff_date": "2026-12-16",
+    "kickoff_date": "2026-12-17",
     "kickoff_time": "08:00",
-    "match_date": "2026-12-16",
+    "match_date": "2026-12-17",
     "match_time": "08:00",
     "duration": "3.5",
     "servers": [
@@ -127,20 +873,20 @@
     ]
   },
   {
-    "id": "UtahMammoth-NewYorkIslanders",
-    "league": "NHL",
+    "id": "NewOrleansPelicans-NewYorkKnicks",
+    "league": "NBA",
     "team1": {
-      "name": "Utah Mammoth",
+      "name": "New Orleans Pelicans",
       "logo": ""
     },
     "team2": {
-      "name": "New York Islanders",
+      "name": "New York Knicks",
       "logo": ""
     },
-    "kickoff_date": "2026-12-16",
-    "kickoff_time": "09:00",
-    "match_date": "2026-12-16",
-    "match_time": "09:00",
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "08:00",
+    "match_date": "2026-12-17",
+    "match_time": "08:00",
     "duration": "3.5",
     "servers": [
       {
@@ -150,20 +896,20 @@
     ]
   },
   {
-    "id": "DallasStars-WashingtonCapitals",
-    "league": "NHL",
+    "id": "OklahomaCityThunder-SacramentoKings",
+    "league": "NBA",
     "team1": {
-      "name": "Dallas Stars",
+      "name": "Oklahoma City Thunder",
       "logo": ""
     },
     "team2": {
-      "name": "Washington Capitals",
+      "name": "Sacramento Kings",
       "logo": ""
     },
-    "kickoff_date": "2026-12-16",
-    "kickoff_time": "09:30",
-    "match_date": "2026-12-16",
-    "match_time": "09:30",
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "08:00",
+    "match_date": "2026-12-17",
+    "match_time": "08:00",
     "duration": "3.5",
     "servers": [
       {
@@ -173,33 +919,133 @@
     ]
   },
   {
-    "id": "PortlandTrailBlazers-DenverNuggets",
+    "id": "HoustonRockets-MilwaukeeBucks",
     "league": "NBA",
     "team1": {
-      "name": "Portland Trail Blazers",
+      "name": "Houston Rockets",
       "logo": ""
     },
     "team2": {
-      "name": "Denver Nuggets",
+      "name": "Milwaukee Bucks",
       "logo": ""
     },
-    "kickoff_date": "2026-12-16",
-    "kickoff_time": "11:00",
-    "match_date": "2026-12-16",
-    "match_time": "11:00",
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "08:30",
+    "match_date": "2026-12-17",
+    "match_time": "08:30",
     "duration": "3.5",
     "servers": [
       {
-        "url": "https://multi.govoet.cc/?envivo=1",
+        "url": "https://multi.govoet.cc/?envivo=182",
+        "label": "CH-US"
+      }
+    ]
+  },
+  {
+    "id": "AnaheimDucks-VancouverCanucks",
+    "league": "NHL",
+    "team1": {
+      "name": "Anaheim Ducks",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Vancouver Canucks",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "09:00",
+    "match_date": "2026-12-17",
+    "match_time": "09:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=183",
+        "label": "CH-US"
+      }
+    ]
+  },
+  {
+    "id": "ColoradoAvalanche-NewYorkIslanders",
+    "league": "NHL",
+    "team1": {
+      "name": "Colorado Avalanche",
+      "logo": ""
+    },
+    "team2": {
+      "name": "New York Islanders",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "09:00",
+    "match_date": "2026-12-17",
+    "match_time": "09:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=184",
+        "label": "CH-US"
+      }
+    ]
+  },
+  {
+    "id": "MinnesotaTimberwolves-LosAngelesLakers",
+    "league": "NBA",
+    "team1": {
+      "name": "Minnesota Timberwolves",
+      "logo": ""
+    },
+    "team2": {
+      "name": "Los Angeles Lakers",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "09:30",
+    "match_date": "2026-12-17",
+    "match_time": "09:30",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=2",
         "label": "CH-FR"
       },
       {
-        "url": "https://multi.govoet.cc/?envivo=182",
+        "url": "https://multi.govoet.cc/?envivo=185",
         "label": "CH-US"
       },
       {
-        "url": "https://multi.govoet.cc/?envivo=75",
+        "url": "https://multi.govoet.cc/?envivo=64",
         "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=88",
+        "label": "CH-ES"
+      },
+      {
+        "url": "https://multi.govoet.cc/?envivo=97",
+        "label": "CH-ES"
+      }
+    ]
+  },
+  {
+    "id": "VegasGoldenKnights-SanJoseSharks",
+    "league": "NHL",
+    "team1": {
+      "name": "Vegas Golden Knights",
+      "logo": ""
+    },
+    "team2": {
+      "name": "San Jose Sharks",
+      "logo": ""
+    },
+    "kickoff_date": "2026-12-17",
+    "kickoff_time": "10:00",
+    "match_date": "2026-12-17",
+    "match_time": "10:00",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?envivo=186",
+        "label": "CH-US"
       }
     ]
   }
