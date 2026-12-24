@@ -1,47 +1,65 @@
 [
   {
-    "id": "ndqmrs3e8onhrkv",
-    "league": "Hiệp hội Bóng rổ Quốc gia",
+    "id": "vrqwni089mzb4qn",
+    "league": "Giải vô địch Costa Rica",
     "team1": {
-      "name": "Atlanta Hawks",
-      "logo": "https://img.cltvap.cc/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png!w80"
+      "name": "Alajuelense",
+      "logo": "https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80"
     },
     "team2": {
-      "name": "Detroit Pistons",
-      "logo": "https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80"
+      "name": "Cartagines",
+      "logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80"
     },
     "kickoff_date": "2026-12-24",
-    "kickoff_time": "07:00",
+    "kickoff_time": "09:00",
     "match_date": "2026-12-24",
-    "match_time": "07:00",
-    "status": "scheduled",
-    "status_desc": "",
-    "score": "",
-    "sport": "Basketball",
+    "match_time": "09:00",
+    "status": "inprogress",
+    "status_desc": "Halftime",
+    "score": "0 - 0",
+    "sport": "Football",
     "duration": "3.5",
-    "servers": []
-  },
-  {
-    "id": "ezk90sp2g52c1kn",
-    "league": "Hiệp hội Bóng rổ Quốc gia",
-    "team1": {
-      "name": "Đội bóng rổ Boston Celtics",
-      "logo": "https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80"
-    },
-    "team2": {
-      "name": "Portland Trail Blazers",
-      "logo": "https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80"
-    },
-    "kickoff_date": "2026-12-24",
-    "kickoff_time": "07:30",
-    "match_date": "2026-12-24",
-    "match_time": "07:30",
-    "status": "scheduled",
-    "status_desc": "",
-    "score": "",
-    "sport": "Basketball",
-    "duration": "3.5",
-    "servers": []
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlLmh6dHgyMDIwLmNvbS9saXZlLzE0ODU0NTU3XzA1OGMyNTRlMjQwNDQ3N2M5OTY0MDgwOTBlNzU2ZjE2X2F1dG9DaGFuZ2UubTN1OA%3D%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUud2VjaWxlLmFwcC9saXZlLzU5NDQ0NTgxLm0zdTg%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUueWVmcHdtYy5hcHAvbGl2ZS81OTQ0NDU4MV90c2MubTN1OA%3D%3D",
+        "label": "CH-NA"
+      }
+    ],
+    "ht_score": "0 - 0",
+    "stats": {
+      "corners": {
+        "home": 4,
+        "away": 2
+      },
+      "yellow_cards": {
+        "home": 0,
+        "away": 1
+      },
+      "red_cards": {
+        "home": 0,
+        "away": 0
+      },
+      "shots_on_target": {
+        "home": 0,
+        "away": 0
+      },
+      "shots_off_target": {
+        "home": 4,
+        "away": 5
+      },
+      "possession": {
+        "home": 47,
+        "away": 53
+      }
+    }
   },
   {
     "id": "zrknxs5yenrcwql",
@@ -58,12 +76,86 @@
     "kickoff_time": "07:30",
     "match_date": "2026-12-24",
     "match_time": "07:30",
-    "status": "scheduled",
+    "status": "inprogress",
     "status_desc": "",
-    "score": "",
+    "score": "82 - 108",
     "sport": "Basketball",
     "duration": "3.5",
-    "servers": []
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUud2VjaWxlLmFwcC9saXZlLzg3Mzc5MTE0Lm0zdTg%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUueWVmcHdtYy5hcHAvbGl2ZS84NzM3OTExNF90c2MubTN1OA%3D%3D",
+        "label": "CH-NA"
+      }
+    ],
+    "ht_score": "47 - 65",
+    "period_scores": {
+      "home": [
+        20,
+        27,
+        20,
+        15,
+        0
+      ],
+      "away": [
+        27,
+        38,
+        32,
+        11,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ezk90sp2g52c1kn",
+    "league": "Hiệp hội Bóng rổ Quốc gia",
+    "team1": {
+      "name": "Boston Celtics",
+      "logo": "https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80"
+    },
+    "team2": {
+      "name": "Portland Trail Blazers",
+      "logo": "https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80"
+    },
+    "kickoff_date": "2026-12-24",
+    "kickoff_time": "07:30",
+    "match_date": "2026-12-24",
+    "match_time": "07:30",
+    "status": "inprogress",
+    "status_desc": "",
+    "score": "88 - 90",
+    "sport": "Basketball",
+    "duration": "3.5",
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUud2VjaWxlLmFwcC9saXZlLzU2OTk4MTIwLm0zdTg%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUueWVmcHdtYy5hcHAvbGl2ZS81Njk5ODEyMF90c2MubTN1OA%3D%3D",
+        "label": "CH-NA"
+      }
+    ],
+    "ht_score": "40 - 51",
+    "period_scores": {
+      "home": [
+        29,
+        11,
+        28,
+        20,
+        0
+      ],
+      "away": [
+        31,
+        20,
+        15,
+        24,
+        0
+      ]
+    }
   },
   {
     "id": "o17p8syw9pzhykj",
@@ -80,34 +172,38 @@
     "kickoff_time": "08:00",
     "match_date": "2026-12-24",
     "match_time": "08:00",
-    "status": "scheduled",
+    "status": "inprogress",
     "status_desc": "",
-    "score": "",
+    "score": "83 - 85",
     "sport": "Basketball",
     "duration": "3.5",
-    "servers": []
-  },
-  {
-    "id": "vmqy6sn1w80hgk9",
-    "league": "Hiệp hội Bóng rổ Quốc gia",
-    "team1": {
-      "name": "Milwaukee Bucks",
-      "logo": "https://img.cltvap.cc/basketball/team/172138a954c51bb257ac1ebaa52f01a1.png!w80"
-    },
-    "team2": {
-      "name": "Minnesota Timberwolves",
-      "logo": "https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80"
-    },
-    "kickoff_date": "2026-12-24",
-    "kickoff_time": "08:00",
-    "match_date": "2026-12-24",
-    "match_time": "08:00",
-    "status": "scheduled",
-    "status_desc": "",
-    "score": "",
-    "sport": "Basketball",
-    "duration": "3.5",
-    "servers": []
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUud2VjaWxlLmFwcC9saXZlLzgyMDU0ODUzLm0zdTg%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUueWVmcHdtYy5hcHAvbGl2ZS84MjA1NDg1M190c2MubTN1OA%3D%3D",
+        "label": "CH-NA"
+      }
+    ],
+    "ht_score": "53 - 60",
+    "period_scores": {
+      "home": [
+        28,
+        25,
+        27,
+        3,
+        0
+      ],
+      "away": [
+        30,
+        30,
+        23,
+        2,
+        0
+      ]
+    }
   },
   {
     "id": "jr7o9s3g1ddtg70",
@@ -124,34 +220,38 @@
     "kickoff_time": "09:00",
     "match_date": "2026-12-24",
     "match_time": "09:00",
-    "status": "scheduled",
+    "status": "inprogress",
     "status_desc": "",
-    "score": "",
+    "score": "43 - 34",
     "sport": "Basketball",
     "duration": "3.5",
-    "servers": []
-  },
-  {
-    "id": "vrqwni089mzb4qn",
-    "league": "Giải vô địch Costa Rica",
-    "team1": {
-      "name": "Alajuelense",
-      "logo": "https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80"
-    },
-    "team2": {
-      "name": "Cartagines",
-      "logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80"
-    },
-    "kickoff_date": "2026-12-24",
-    "kickoff_time": "09:00",
-    "match_date": "2026-12-24",
-    "match_time": "09:00",
-    "status": "scheduled",
-    "status_desc": "",
-    "score": "",
-    "sport": "Football",
-    "duration": "3.5",
-    "servers": []
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUud2VjaWxlLmFwcC9saXZlLzkwODY1NDE1Lm0zdTg%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUueWVmcHdtYy5hcHAvbGl2ZS85MDg2NTQxNV90c2MubTN1OA%3D%3D",
+        "label": "CH-NA"
+      }
+    ],
+    "ht_score": "43 - 34",
+    "period_scores": {
+      "home": [
+        35,
+        8,
+        0,
+        0,
+        0
+      ],
+      "away": [
+        20,
+        14,
+        0,
+        0,
+        0
+      ]
+    }
   },
   {
     "id": "ndkzysnpjortx73",
@@ -168,12 +268,38 @@
     "kickoff_time": "10:00",
     "match_date": "2026-12-24",
     "match_time": "10:00",
-    "status": "scheduled",
+    "status": "inprogress",
     "status_desc": "",
-    "score": "",
+    "score": "0 - 0",
     "sport": "Basketball",
     "duration": "3.5",
-    "servers": []
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUud2VjaWxlLmFwcC9saXZlLzE5OTE5NTc3Lm0zdTg%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUueWVmcHdtYy5hcHAvbGl2ZS8xOTkxOTU3N190c2MubTN1OA%3D%3D",
+        "label": "CH-NA"
+      }
+    ],
+    "ht_score": "0 - 0",
+    "period_scores": {
+      "home": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "away": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
   },
   {
     "id": "9gkl6s6xronimkx",
@@ -190,12 +316,38 @@
     "kickoff_time": "10:00",
     "match_date": "2026-12-24",
     "match_time": "10:00",
-    "status": "scheduled",
+    "status": "inprogress",
     "status_desc": "",
-    "score": "",
+    "score": "0 - 0",
     "sport": "Basketball",
     "duration": "3.5",
-    "servers": []
+    "servers": [
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUud2VjaWxlLmFwcC9saXZlLzU2OTk4MTIwLm0zdTg%3D",
+        "label": "CH-NA"
+      },
+      {
+        "url": "https://multi.govoet.cc/?hls=aHR0cHM6Ly9saXZlMDUueWVmcHdtYy5hcHAvbGl2ZS81Njk5ODEyMF90c2MubTN1OA%3D%3D",
+        "label": "CH-NA"
+      }
+    ],
+    "ht_score": "0 - 0",
+    "period_scores": {
+      "home": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "away": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
   },
   {
     "id": "527rjswdlyma4ke",
